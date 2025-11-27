@@ -1,0 +1,18 @@
+package com.example.myroomsatu.uicontroller
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.navigation.NavHostController
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.rememberNavController
+import androidx.compose.material3.ExperimentalMaterial3Api
+import com.example.myroomsatu.view.route.DestinasiHome
+import com.example.myroomsatu.view.route.DestinasiEntry
+// Import fungsi Composable layar (Sesuaikan package ini jika berbeda!)
+ import com.example.myroomsatu.ui.halaman.HomeScreen
+ import com.example.myroomsatu.ui.halaman.EntrySiswaScreen
+
+
+
+
