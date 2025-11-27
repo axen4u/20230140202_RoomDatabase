@@ -16,3 +16,8 @@ import com.example.myroomsatu.view.route.DestinasiEntry
 
 
 
+@Composable
+fun SiswaApp(navController: NavHostController = rememberNavController(), modifier: Modifier = Modifier) {
+    HostNavigasi(navController = navController, modifier = modifier)
+}
+
