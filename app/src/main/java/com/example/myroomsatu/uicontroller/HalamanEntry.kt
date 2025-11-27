@@ -25,4 +25,17 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.myroomsatu.R
 import com.example.myroomsatu.view.route.DestinasiEntry
 import kotlinx.coroutines.launch
-}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun EntrySiswaScreen(
+    navigateBack: () -> Unit,
+    modifier: Modifier = Modifier,
+    viewModel: EntryViewModel = viewModel(factory = PenyediaViewModel.Factory)
+) {
+    val coroutineScope = rememberCoroutineScope()
+    val scrollBehavior = TopAppBarDefaults.enterAlwaysScrollBehavior()
+
+    Scaffold(
+        modifier = modifier.nestedScroll(scrollBehavior.nestedScrollConnection),
+        topBar }
