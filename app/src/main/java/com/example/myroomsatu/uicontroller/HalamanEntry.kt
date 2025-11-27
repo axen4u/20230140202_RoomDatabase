@@ -136,4 +136,12 @@ fun FormInputSiswa(
                 text = stringResource(R.string.required_fields),
                 modifier = Modifier.padding(start = dimensionResource(id = R.dimen.padding_medium))
             )
-       
+        }
+
+        HorizontalDivider(
+            modifier = Modifier.padding(bottom = dimensionResource(id = R.dimen.padding_medium)),
+            thickness = dimensionResource(id = R.dimen.divider_thickness),
+            color = Color.Blue
+        )
+    }
+}
