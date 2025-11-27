@@ -54,4 +54,13 @@ fun EntrySiswaScreen(
                     viewModel.saveSiswa()
                     navigateBack()
                 }
-            }
+            },
+            modifier = Modifier
+                .padding(innerPadding)
+                .verticalScroll(rememberScrollState())
+                .fillMaxWidth()
+        )
+    }
+}
+
+}
