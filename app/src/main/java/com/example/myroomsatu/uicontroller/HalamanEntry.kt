@@ -85,4 +85,10 @@ fun EntrySiswaBody(
             enabled = uiStateSiswa.isEntryValid,
             shape = MaterialTheme.shapes.small,
             modifier = Modifier.fillMaxWidth()
-        ) }
+        ) {
+            Text(text = stringResource(R.string.submit))
+        }
+    }
+}
+
+@
